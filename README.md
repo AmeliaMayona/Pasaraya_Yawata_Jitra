@@ -21,7 +21,7 @@ This project is a multi-page corporate website for **Pasaraya Yawata (Jitra)** (
 | AMELIA SUSANTI BINTI ABU BAKAR | 2024227206 | Project Lead, Home Page (`pages/index.html`), GitHub Management, Vanilla JS (`js/script.js`), Path QA, & Responsive CSS |
 | MUHAMMAD KHAIRUL IKHWAN BIN ABDULLAH | 2024295708 | About Us (`pages/about.html`), Corporate Identity, & Layout Consistency |
 | NURDAMIA' INSYIRAH BINTI JAAFAR | 2024244682 | Departments (`pages/departments.html`) & Promotions (`pages/promotions.html`), Products Catalogue (`pages/products.html`), &  Media Optimisation |
-| NUR KHAIRINA DAMIA BINTI MOHAMAD SOPIAN | 2024237146 | Project Report
+| NUR KHAIRINA DAMIA BINTI MOHAMAD SOPIAN | 2024237146 | Project Report Documentation
 
 ---
 
