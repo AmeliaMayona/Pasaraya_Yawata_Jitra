@@ -72,5 +72,3 @@ Yawata_Website_Project/
 │   └── promotions.html         # Featured/past promotions & announcements
 ├── .gitignore                  # Ignored OS/editor files
 └── README.md                   # Project documentation
-
-
