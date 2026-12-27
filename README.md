@@ -3,9 +3,8 @@
 Course: IMD318 — Introduction to Web Content Management and Design  
 Assessment: Group Assignment (Corporate Website Design, Development & Deployment)  
 Live Website: [https://ameliamayona.github.io/Pasaraya_Yawata_Jitra/pages/index.html]
-
 Repository: [https://github.com/AmeliaMayona/Pasaraya_Yawata_Jitra]
-
+Report Repository: [https://github.com/AmeliaMayona/Pasaraya_Yawata_Jitra_Report]
 ---
 
 ## 1. Project Purpose & Organisation Overview
@@ -18,10 +17,10 @@ This project is a multi-page corporate website for **Pasaraya Yawata (Jitra)** (
 ## 2. Team Members & Roles
 | Name | Student ID | Primary Responsibilities |
 | :--- | :--- | :--- |
-| AMELIA SUSANTI BINTI ABU BAKAR | 2024227206 | Project Lead, Home Page (`pages/index.html`), GitHub Management, Vanilla JS (`js/script.js`), Responsive CSS, Media Optimisation, & Path QA |
-| MUHAMMAD KHAIRUL IKHWAN BIN ABDULLAH | 2024295708 | About Us (`pages/about.html`), Corporate Identity, & Layout Consistency |
-| NURDAMIA' INSYIRAH BINTI JAAFAR | 2024244682 | Departments (`pages/departments.html`) & Promotions (`pages/promotions.html`), Products Catalogue (`pages/products.html`),  Media Optimisation, & Project Report Documentation |
-| NUR KHAIRINA DAMIA BINTI MOHAMAD SOPIAN | 2024237146 | Project Report Documentation |
+| AMELIA SUSANTI BINTI ABU BAKAR | 2024227206 | Project Lead & GitHub Management, Home Page (pages/index.html), Responsive CSS & Vanilla JavaScript (js/script.js), Media Optimization & Path QA, & Main Project Report Handler |
+| MUHAMMAD KHAIRUL IKHWAN BIN ABDULLAH | 2024295708 | About Us (pages/about.html), Corporate Identity, & CSS for Layout Consistency |
+| NURDAMIA' INSYIRAH BINTI JAAFAR | 2024244682 | Departments (pages/departments.html), Promotions (pages/promotions.html), Products Catalogue (pages/products.html), Media Optimization, & Main Project Report Documentation |
+| NUR KHAIRINA DAMIA BINTI MOHAMAD SOPIAN | 2024237146 | Report Documentation Assistant |
 
 ---
 
