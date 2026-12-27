@@ -2,9 +2,11 @@
 
 Course: IMD318 — Introduction to Web Content Management and Design  
 Assessment: Group Assignment (Corporate Website Design, Development & Deployment)  
-Live Website: [https://ameliamayona.github.io/Pasaraya_Yawata_Jitra/pages/index.html]
-Repository: [https://github.com/AmeliaMayona/Pasaraya_Yawata_Jitra]
-Report Repository: [https://github.com/AmeliaMayona/Pasaraya_Yawata_Jitra_Report]
+Report Repository: https://github.com/AmeliaMayona/Pasaraya_Yawata_Jitra_Report
+
+Live Website: https://ameliamayona.github.io/Pasaraya_Yawata_Jitra/pages/index.html
+Repository: https://github.com/AmeliaMayona/Pasaraya_Yawata_Jitra
+
 ---
 
 ## 1. Project Purpose & Organisation Overview
